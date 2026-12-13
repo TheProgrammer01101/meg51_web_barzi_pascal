@@ -1,44 +1,149 @@
+@font-face {
+    font-family: 'Barlow';
+    src: url('assets/fonts/barlow-regular.woff2');
+    font-weight: normal;
+}
 
+@font-face {
+    font-family: 'Barlow';
+    src: url('assets/fonts/barlow-bold.woff2');
+    font-weight: bold;
+}
 
+:root {
+    --primary-color: rgb(98, 104, 81);
+    --accent-color: rgb(179, 85, 37);
+    --white-color: rgb(231, 226, 211);
+    --border-radius: 8px;
+    --padding-inline-container: 20px;
+}
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
 html {
     scroll-behavior: smooth
 }
-.navigation-grid {
-    display: grid;
-    grid-template-columns: auto 1fr;
-    align-items: center;
-    background-color: rgb(98, 104, 81);
-    width: 100%;
-    padding: 20px;
+
+body {
+    font-family: Barlow, 'Arial', 'sans-serif';
 }
-.logo { 
-    max-width: auto;
-    height: 40px;
-    display: block
-}
-.navigation-links {
-    display: grid;
-    grid-auto-flow: column;
-    justify-content: end;
-    column-gap: 2rem;
-    list-style: none;
-}
-nav ul a {
-    text-decoration: none;
-    color: rgb(234, 229, 214)
-} 
-.hero{
-    position: relative;
-    img {
-    display: block;
-    width: 100%;
-    height: auto;
+
+header {
+    #menu {
+        background-color: var(--accent-color);
+        height: 50px;
+        width: 50px;
+        border-radius: var(--border-radius);
+        border: none;
+        display: flex;
+        justify-content: center;
+        position: relative;
+        .lines {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            height: 3px;
+            width: 34px;
+            background-color: var(--white-color);
+            border-radius: var(--border-radius);
+            position: absolute;
+            top: 24px; /* 14 + 14 top und bottom damit mittig bleibt */
+            &:before, &:after {
+                transition: all 150ms ease-in-out;
+            }
+            &:before {
+                content: '';
+                display: block;
+                position: absolute;
+                top: 14px;
+                height: 3px;
+                width: 34px;
+                background-color: var(--white-color);
+                border-radius: var(--border-radius);
+            }
+            &:after {
+                content: '';
+                display: block;
+                position: absolute;
+                bottom: 14px;
+                height: 3px;
+                width: 34px;
+                background-color: var(--white-color);
+                border-radius: var(--border-radius);
+            }
+        }
+    }
+    #menu.open .lines {
+        background-color: transparent;
+        &:before {
+            rotate: -45deg;
+            top: 0;
+        }
+        &:after {
+            rotate: 45deg;
+            bottom: 0;
+        }
+    }
+
+    .nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background-color: var(--primary-color);
+        width: 100%;
+        height: 85px;
+        .logo {
+            max-width: 5rem;
+            width: 119px;
+            height: 44px;
+            display: block
+        }
+        .nav-links {
+            display: flex;
+            gap: 50px /* 50px sodass einfach zu tippen ist */;
+            padding-inline: var(--padding-inline-container);
+            padding-block: 24px;
+            flex-direction: column;
+            list-style: none;
+            position: absolute;
+            top: 84px; /* ein Pixel weniger als nav height, damit kein weißer Blitzer entsteht */
+            left: -768px;
+            text-transform: uppercase;
+            font-weight: bold;
+            background-color: var(--primary-color);
+            width: 100%;
+            transition: all 150ms ease-in-out;
+            a {
+                text-decoration: none;
+                color: rgb(234, 229, 214)
+            }
+        }
+        .nav-links.open {
+            left: 0;
+        }
     }
 }
+
+.container {
+    max-width: 940px;
+    padding-inline: var(--padding-inline-container);
+}
+
+.hero{
+    img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+}
+
 /*Farbübergang*/
 /*Platzierung, Größe, Kontrast, Schriftart noch zu ändern*/
 h1 {
-    color: rgb(98, 104, 81);
+    color: var(--primary-color);
     position: absolute;
     top: 50%;
     left: 50%;
@@ -53,7 +158,6 @@ color:rgb(179, 85, 37) ;
     font-weight: bold;
 }
 p {
-    font-family: Barlow;
     font-size: 16px;
     padding-left: 1rem;
     padding-right: 1rem;
@@ -89,7 +193,6 @@ p {
 }
 /*Schriftart noch default*/
 h3 {
-    font-family: Josefin Sans;
     text-align: center;
     color:rgb(179, 85, 37)
 }
@@ -151,7 +254,7 @@ h5 {
 }
 footer {
     color: rgb(234, 229, 214);
-    background-color: rgb(98, 104, 81);
+    background-color: var(--primary-color);
     padding: 1em
 }
 .kontakt-grid {
