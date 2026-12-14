@@ -13,7 +13,12 @@ window.addEventListener('resize', () => {
 function heroImgReposition (){
     const heroWidth = heroImg.width;
     const hiddenImgHeight = (1478 / 750) * heroWidth;
-    heroImg.style.objectPosition = `0 ${-hiddenImgHeight + heroWidth + 390}px`;
+    if(window.innerWidth <= 768) {
+        heroImg.style.objectPosition = `0 ${-hiddenImgHeight + heroWidth + 390}px`;
+    }
+    else if(window.innerWidth > 768) {
+        heroImg.style.objectPosition = `0 ${-hiddenImgHeight + heroWidth + 300}px`;
+    }
 }
 
 heroImgReposition();
