@@ -8,26 +8,37 @@
 </head>
 <body>
   <header>
-    <nav class="nav container">
-       <img class="logo" src="assets/Logo_paen.svg" alt="pæn Logo">
-       <!--Burger oder unsorted list?-->
-        <button id="menu">
-            <span class="lines"></span>
-        </button>
-       <ul class="nav-links">
-        <li><a href="#ueber-paen">Über pæn</a></li>
-        <li><a href="#produkte">Produkte</a></li>
-        <li><a href="#gewinnspiel">Gewinnspiel</a></li>
-       </ul>
+    <nav class="nav">
+       <div class="container">
+           <img class="logo" src="assets/Logo_paen.svg" alt="pæn Logo">
+           <!--Burger oder unsorted list?-->
+           <button id="menu">
+               <span class="lines"></span>
+           </button>
+           <ul class="nav-links">
+               <li><a href="#ueber-paen">Über pæn</a></li>
+               <li><a href="#produkte">Produkte</a></li>
+               <li><a href="#gewinnspiel">Gewinnspiel</a></li>
+           </ul>
+       </div>
     </nav>
       <section class="hero">
           <!--Skalierung-->
+          <div class="container">
+              <div class="overlay-content">
+                  <h1 class="primary-heading">Be Basic. But <span class="highlight-text">Bold</span></h1>
+                  <p class="hero-paragraph">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore aliqua.</p>
+
+
+                  <a href="#produkte" class="button">Zu den Produkten</a>
+
+              </div>
+          </div>
           <picture>
-              <source srcset="assets/img/Composing_FHD.webp" media="(min-width: 1920px)">
+              <source srcset="assets/img/Composing_FHD.webp" media="(min-width: 1400px)">
               <source srcset="assets/img/Composing_4k.webp" media="(min-width: 2560px)">
-              <img src="assets/img/Composing_mobil.webp" alt="die 3 Gründerinnen des Pæn-Teams">
+              <img class="hero-img" src="assets/img/Composing_mobil.webp" alt="die 3 Gründerinnen des Pæn-Teams">
           </picture>
-          <h1>Be Basic. But <span class="highlight">Bold</span></h1>
       </section>
   </header>
   <main>
@@ -114,7 +125,6 @@
       </div> 
       <button>Jetzt Gewinnen</button>
       </div>
-    </div>  
     </div>
    </form>
   </div>

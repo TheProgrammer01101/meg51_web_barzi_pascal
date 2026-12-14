@@ -4,3 +4,16 @@ menu.onclick = function () {
     menu.classList.toggle('open');
     navLinks.classList.toggle('open');
 }
+
+let heroImg = document.querySelector('.hero-img');
+window.addEventListener('resize', () => {
+    heroImgReposition();
+})
+
+function heroImgReposition (){
+    const heroWidth = heroImg.width;
+    const hiddenImgHeight = (1478 / 750) * heroWidth;
+    heroImg.style.objectPosition = `0 ${-hiddenImgHeight + heroWidth + 390}px`;
+}
+
+heroImgReposition();
