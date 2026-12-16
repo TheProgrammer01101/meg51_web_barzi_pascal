@@ -135,49 +135,68 @@
        </div>
    </div>
    </section>
- <section id="gewinnspiel">
-  <div class="Gewinnspiel">
-  <h2 class="secondary-heading"><span class="highlight">Gewinne</span> unseren Bestseller!</h2>
-  <p>Nutze deine Chance, jetzt unseren absoluten Bestseller zu gewinnen! Das 100 % Bio-Baumwolle T-Shirt von pæn im lässigen unisex-Oversize Schnitt kannst du vielleicht bald dein eigenes nennen. Alles, was du dafür tun musst, ist das folgende Formular auszufüllen und uns deine Wunschfarbe für das T-Shirt zu nennen.
-    Wir drücken dir ganz fest die Daumen!</p>
-    <!--Formular-->
-  <div class="formular-grid">
-   <form action="#" class="Formular">
-    <div class="input-box">
-      <label>Vorname</label>
-      <input type="text" placeholder="z. B. Max" required>
-    </div>
-    <div class="input-box">
-      <label>Nachname</label>
-      <input type="text" placeholder="z. B. Mustermann" required>
-    </div>
-    <div class="input-box">
-      <label>E-Mail</label>
-      <input type="text" placeholder="z. B. max.mustermann@example.com" required>
-    </div>
-    <div class="input-box">
-      <label>Größe</label>
-      <input type="text" placeholder="z. B. Größe S" required>
-    <div class="farbe">
-      <p>Wunschfarbe</p>
-      <div class="farb-container">
-        <input class="radio-farbe" type="radio" id="check-beige" name="Wunschfarbe">
-        <label for="check-beige">Beige</label>
-      </div>
-        <div class="farb-container">
-        <input class="radio-farbe" type="radio" id="check-braun" name="Wunschfarbe">
-        <label for="check-braun">Braun</label>
-      </div>  
-        <div class="farb-container">
-        <input class="radio-farbe" type="radio" id="check-weiß" name="Wunschfarbe">
-        <label for="check-weiß">Weiß</label> 
-      </div> 
-      <button>Jetzt Gewinnen</button>
-      </div>
-    </div>
-   </form>
-  </div>
+ <section id="form-gewinnspiel" class="py-section">
+ <div class="container">
+     <div class="text-form-container">
+         <div class="text-container">
+             <h2 class="secondary-heading"><span class="highlight-text">Gewinne</span> unseren Bestseller!</h2>
+             <p>Nutze deine Chance, jetzt unseren absoluten Bestseller zu gewinnen! Das 100 % Bio-Baumwolle T-Shirt von pæn im lässigen unisex-Oversize Schnitt kannst du vielleicht bald dein eigenes nennen. Alles, was du dafür tun musst, ist das folgende Formular auszufüllen und uns deine Wunschfarbe für das T-Shirt zu nennen.
+                 Wir drücken dir ganz fest die Daumen!</p>
+         </div>
+
+         <div class="form-container">
+             <form action="#" class="formular">
+                 <div class="group-form">
+                     <div class="input-box">
+                         <label>Vorname</label>
+                         <input type="text" placeholder="Vorname eingeben" required>
+                     </div>
+                     <div class="input-box">
+                         <label>Nachname</label>
+                         <input type="text" placeholder="Nachname eingeben" required>
+                     </div>
+                 </div>
+                 <div class="input-box">
+                     <label for="email">E-Mail</label>
+                     <input type="email" id="email" placeholder="E-Mail eingeben" required>
+                 </div>
+                 <div class="group-form">
+                     <div class="input-box">
+                         <label for="select-size">Größe</label>
+                         <div class="select-container">
+                             <div class="pseudo-select">
+                                 <img src="assets/icons/arrow.svg" alt="">
+                             </div>
+                             <select id="select-size">
+                                 <option disabled selected>Größe auswählen</option>
+                                 <option>S</option>
+                                 <option>M</option>
+                                 <option>L</option>
+                                 <option>XL</option>
+                             </select>
+                         </div>
+                     </div>
+                     <div class="input-box">
+                         <label for="select-color" >Wunschfarbe</label>
+                         <div class="select-container">
+                             <div class="pseudo-select">
+                                 <img src="assets/icons/arrow.svg" alt="">
+                             </div>
+                             <select id="select-color">
+                                 <option disabled selected>Farbe auswählen</option>
+                                 <option>A</option>
+                                 <option>A</option>
+                                 <option>A</option>
+                             </select>
+                         </div>
+                     </div>
+                 </div>
+                 <button class="button" type="submit" >Jetzt Gewinnen</button>
+             </form>
+         </div>
+     </div>
  </div>
+
  </section>
   </main>
   <footer>

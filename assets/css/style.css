@@ -46,9 +46,10 @@ body {
 }
 
 .container {
-    max-width: 940px;
+    max-width: 1024px;
     padding-inline: var(--padding-inline-container);
     margin: auto;
+
 }
 
 .highlight-text {
@@ -85,6 +86,8 @@ body {
     border-radius: var(--border-radius);
     width: fit-content;
     font-weight: bold;
+    font-size: 20px;
+    border: none;
 }
 
 header {
@@ -207,6 +210,7 @@ header {
         &:after{
             content: '';
             position: absolute;
+            top: 0;
             right: 0;
             left: 0;
             background: linear-gradient(to bottom, #EAE5D6, rgba(234, 229, 214, 0.05));
@@ -398,48 +402,90 @@ header {
     }
 }
 
-
-/*Schriftart noch default*/
-/*Schriftart noch default*/
-.Gewinnspiel {
+#form-gewinnspiel {
     background-color: var(--begie-color);
-    padding: 1em;
-    padding-bottom: 50px;
+
+    .text-form-container {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 16px;
+
+        .formular {
+            .input-box, .group-form, .select-container {
+                margin-bottom: 12px;
+            }
+            input, select {
+                border-radius: var(--border-radius);
+
+                width: 100%;
+                max-width: 100%;
+                height: 60px;
+                display: block;
+                padding: 16px;
+                appearance: none;
+                border: 1px solid #6666;
+                font-size: 18px;
+            }
+            input::placeholder, select, label {
+                color: #666;
+            }
+            label {
+                display: inline-block;
+                margin-bottom: 6px;
+            }
+            input:focus, select:focus {
+                outline: 2px var(--accent-color) solid;
+                border: none;
+            }
+
+            .select-container {
+                position: relative;
+                width: 100%;
+                height: 60px;
+                select {
+                    position: absolute;
+                    background-color: white;
+                    z-index: 1;
+                }
+                .pseudo-select {
+                    width: 100%;
+                    height: 60px;
+                    position: absolute;
+                    img {
+                        position: absolute;
+                        right: 20px;
+                        top: 25px;
+                        z-index: 99;
+                    }
+                }
+            }
+            .button {
+                width: 100%;
+            }
+        }
+
+        @media screen and (min-width: 768px) {
+            grid-template-columns: 1fr 1fr;
+            gap: 74px;
+            .formular {
+                .group-form > .input-box {
+                    margin-bottom: 0;
+                }
+                .group-form {
+                    display: flex;
+                    gap: 20px;
+                    > .input-box:has(.select-container) {
+                        width: 50%;
+                    }
+                }
+                #email {
+                    width: 100%;
+                }
+            }
+        }
+    }
 }
-.Formular .input-box {
-     margin-top: 22px;
-}
-label .input-box {
-    display: block
-}
-input {
-    display: block;
-    height: 45px;
-    width: 327px;
-    border-radius: 8px;
-    border-color: rgb(204 204 204);
-    margin-top: 8px;
-}
-.radio-farbe {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    margin: 0px;
-    margin-right: 20px;
-    width: 20px;
-    height: 20px;
-    accent-color: rgb(179, 85, 37)
-}
-.Formular button {
-    height: 56px;
-    width: 327px;
-    border-radius: 8px;
-    border: none;
-    font-weight: bold;
-    color: white;
-    background-color: rgb(179, 85, 37);
-    margin-top: 22px;
-}
+
 .farb-container {
     display: flex;
     align-items: center;
