@@ -21,6 +21,8 @@
     --accent-color: rgb(179, 85, 37);
     --begie-color: rgb(231, 226, 211);
     --black-color: rgb(34, 34, 33);
+    --hover-button-color: rgb(128, 61, 26);
+    --focus-button-color: rgb(77, 56, 46);
     --border-radius: 8px;
     --padding-inline-container: 30px;
 }
@@ -88,6 +90,14 @@ body {
     font-weight: bold;
     font-size: 20px;
     border: none;
+    transition: background-color ease-in-out 150ms;
+    cursor: pointer;
+    &:hover {
+        background-color: var(--hover-button-color);
+    }
+    &:focus {
+        background-color: var(--focus-button-color);
+    }
 }
 
 header {
@@ -369,6 +379,11 @@ header {
             padding: 16px;
             background-color: var(--begie-color);
             border-radius: var(--border-radius);
+            transition: scale 150ms ease-in-out;
+            &:hover {
+                scale: 1.019;
+                cursor: default;
+            }
             .product-name {
                 color: var(--accent-color);
             }
@@ -518,6 +533,9 @@ footer {
             display: flex;
             gap: 35px;
             grid-row: 4 / 5;
+            a {
+                font-weight: bold;
+            }
         }
 
         .kontakt-container {
@@ -577,5 +595,11 @@ footer {
                 align-self: end;
             }
         }
+    }
+}
+
+#impressum, #datenschutz {
+    .primary-heading {
+        margin-bottom: 20px;
     }
 }

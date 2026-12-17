@@ -10,15 +10,15 @@
   <header>
     <nav class="nav">
        <div class="container">
-           <img class="logo" src="assets/Logo_paen.svg" alt="pæn Logo">
+           <a href="index.html"><img class="logo" src="assets/Logo_paen.svg" alt="pæn Logo"></a>
            <!--Burger oder unsorted list?-->
            <button id="menu">
                <span class="lines"></span>
            </button>
            <ul class="nav-links">
-               <li><a href="#ueber-paen">Über pæn</a></li>
-               <li><a href="#produkte">Produkte</a></li>
-               <li><a href="#gewinnspiel">Gewinnspiel</a></li>
+               <li><a href="index.html#ueber-paen">Über pæn</a></li>
+               <li><a href="index.html#produkte">Produkte</a></li>
+               <li><a href="index.html#form-gewinnspiel">Gewinnspiel</a></li>
            </ul>
        </div>
     </nav>
@@ -90,7 +90,7 @@
                <p class="product-description">
                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore aliqua.
                </p>
-               <a href="#formular" class="button">Anfragen</a>
+               <a href="#form-gewinnspiel" class="button">Anfragen</a>
            </div>
            <div class="product-item-card">
                <img class="product-img" src="assets/img/zwei-frauen-lachend.webp" alt="weiße Bluse">
@@ -98,7 +98,7 @@
                <p class="product-description">
                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore aliqua.
                </p>
-               <a href="#formular" class="button">Anfragen</a>
+               <a href="#form-gewinnspiel" class="button">Anfragen</a>
            </div>
            <div class="product-item-card">
                <img class="product-img" src="assets/img/hemd-detail.webp" alt="beiges Hemd">
@@ -106,7 +106,7 @@
                <p class="product-description">
                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore aliqua.
                </p>
-               <a href="#formular" class="button">Anfragen</a>
+               <a href="#form-gewinnspiel" class="button">Anfragen</a>
            </div>
            <div class="product-item-card">
                <img class="product-img" src="assets/img/blazer-buegel.webp" alt="beiger Blazer an Kleiderbügel">
@@ -114,7 +114,7 @@
                <p class="product-description">
                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore aliqua.
                </p>
-               <a href="#formular" class="button">Anfragen</a>
+               <a href="#form-gewinnspiel" class="button">Anfragen</a>
            </div>
            <div class="product-item-card">
                <img class="product-img" src="assets/img/paen-gruenderinnen-hosen.webp" alt="zwei Hosen">
@@ -122,7 +122,7 @@
                <p class="product-description">
                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore aliqua.
                </p>
-               <a href="#formular" class="button">Anfragen</a>
+               <a href="#form-gewinnspiel" class="button">Anfragen</a>
            </div>
            <div class="product-item-card">
                <img class="product-img" src="assets/img/zwei-frauen-gehend.webp" alt="zwei Kleider">
@@ -130,7 +130,7 @@
                <p class="product-description">
                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore aliqua.
                </p>
-               <a href="#formular" class="button">Anfragen</a>
+               <a href="#form-gewinnspiel" class="button">Anfragen</a>
            </div>
        </div>
    </div>
@@ -148,21 +148,21 @@
              <form action="#" class="formular">
                  <div class="group-form">
                      <div class="input-box">
-                         <label>Vorname</label>
-                         <input type="text" placeholder="Vorname eingeben" required>
+                         <label for="firstName">Vorname (Pflichtfeld)</label>
+                         <input id="firstName" type="text" placeholder="Vorname eingeben" required>
                      </div>
                      <div class="input-box">
-                         <label>Nachname</label>
-                         <input type="text" placeholder="Nachname eingeben" required>
+                         <label for="lastName">Nachname (Optional)</label>
+                         <input id="lastName" type="text" placeholder="Nachname eingeben">
                      </div>
                  </div>
                  <div class="input-box">
-                     <label for="email">E-Mail</label>
+                     <label for="email">E-Mail (Pflichtfeld)</label>
                      <input type="email" id="email" placeholder="E-Mail eingeben" required>
                  </div>
                  <div class="group-form">
                      <div class="input-box">
-                         <label for="select-size">Größe</label>
+                         <label for="select-size">Größe (Optional)</label>
                          <div class="select-container">
                              <div class="pseudo-select">
                                  <img src="assets/icons/arrow.svg" alt="">
@@ -177,16 +177,16 @@
                          </div>
                      </div>
                      <div class="input-box">
-                         <label for="select-color" >Wunschfarbe</label>
+                         <label for="select-color" >Wunschfarbe (Optional)</label>
                          <div class="select-container">
                              <div class="pseudo-select">
                                  <img src="assets/icons/arrow.svg" alt="">
                              </div>
                              <select id="select-color">
                                  <option disabled selected>Farbe auswählen</option>
-                                 <option>A</option>
-                                 <option>A</option>
-                                 <option>A</option>
+                                 <option>Schwarz</option>
+                                 <option>Weiß</option>
+                                 <option>Grün</option>
                              </select>
                          </div>
                      </div>
