@@ -41,6 +41,12 @@ html {
 body {
     font-family: Barlow, 'Arial', 'sans-serif';
     line-height: 1.5;
+    p, li, a {
+        font-size: 16px;
+    }
+    label {
+        font-size: 18px;
+    }
 }
 
 a {
@@ -66,22 +72,39 @@ a {
     color: var(--accent-color) ;
 }
 
+.break-sm {
+    display: block;
+    @media screen and (min-width: 500px) {
+        display: unset;
+    }
+}
+
 .lead-in {
     font-weight: bold;
     font-size: 20px;
 }
-.primary-heading, .secondary-heading {
+.primary-heading, .secondary-heading, h1, h2, h3, h4 {
     font-family: Comic Neue, 'Arial', 'sans-serif';
     line-height: 1;
     color: var(--black-color);
+    word-break: break-word;
+    hyphens: auto;
 }
+
+@media screen and (min-width: 768px) {
+    html {
+        font-size: 18px;
+    }
+}
+
+
 .primary-heading {
-    font-size: 76px;
+    font-size: 2.125em;
 }
 
 .secondary-heading {
-    font-size: 32px;
-    margin-block: 16px;
+    font-size: 2em;
+    margin-bottom: 16px;
 }
 
 
@@ -96,7 +119,7 @@ a {
     border-radius: var(--border-radius);
     width: fit-content;
     font-weight: bold;
-    font-size: 20px;
+    font-size: 18px;
     border: none;
     transition: background-color ease-in-out 150ms;
     cursor: pointer;
@@ -250,6 +273,9 @@ header {
            position: absolute;
            top: 20px;
            height: 100%;
+           .primary-heading {
+               font-size: 76px;
+           }
            .button {
                margin-top: 26px;
            }
@@ -402,6 +428,7 @@ header {
             }
             .product-name {
                 color: var(--accent-color);
+                font-size: 20px;
             }
             .product-description {
                 margin-top: 8px;
@@ -591,6 +618,7 @@ footer {
 
         @media screen and (min-width: 768px) {
             grid-template-columns: 1fr 1fr;
+            gap: 44px;
             .text p {
                 margin-top: 15px;
             }
@@ -617,5 +645,9 @@ footer {
 #impressum, #datenschutz {
     .primary-heading {
         margin-bottom: 20px;
+    }
+    h1, h2, h3, h4 {
+        margin-top: 1em;
+        margin-bottom: 0.25em;
     }
 }
